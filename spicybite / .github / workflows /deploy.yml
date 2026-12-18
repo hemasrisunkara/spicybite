@@ -1,0 +1,7 @@
+## Summary
+- Added Part 3 polish: loading, not-found, and error boundaries plus metadata title/description.
+- Configured static export (`output: "export"`, `trailingSlash: true`, `basePath: "/spicybite"` in production) and `generateStaticParams` for recipe routes.
+- Added GitHub Actions workflow at `.github/workflows/deploy.yml` for GitHub Pages.
+
+## Live URL
+https://hemasrisunkara.github.io/spicybite/
